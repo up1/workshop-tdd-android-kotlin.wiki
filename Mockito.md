@@ -1,5 +1,14 @@
 # Working with Mockito
 
+## Setup dependency
+```
+dependencies { ...
+   testImplementation 'com.nhaarman.mockitokotlin2:mockito- kotlin:2.1.0'
+}
+```
+
+## Game
+
 ```
 class GameUnitTests {
 
