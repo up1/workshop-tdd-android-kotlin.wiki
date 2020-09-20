@@ -7,6 +7,11 @@ dependencies { ...
 }
 ```
 
+
+```
+Use a mock-maker-inline extension to allow Mockito mock final classes/ methods.
+```
+
 ## Game
 
 ```
