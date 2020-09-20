@@ -2,7 +2,7 @@
 
 * [Unit testing](https://github.com/up1/workshop-tdd-android-kotlin/wiki/UnitTest)
 * [Mockito](https://github.com/up1/workshop-tdd-android-kotlin/wiki/Mockito)
-   * Repository
+   * [Repository](https://github.com/up1/workshop-tdd-android-kotlin/wiki/Repository-with-Mockito)
 * Integration testing
   * Testing with persistence 
   * Testing with network layer
