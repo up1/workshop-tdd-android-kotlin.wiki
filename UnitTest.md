@@ -1,5 +1,12 @@
 # Unit testing
 
+## Setup dependency
+```
+dependencies {
+    testImplementation 'junit:junit:4.12' 
+}
+```
+
 ## Question 
 ```
 class QuestionUnitTests {
